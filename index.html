@@ -3,34 +3,270 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Descarga mi CV</title>
-    <!-- Vinculamos el archivo CSS -->
+    <title>José Juventino Leal Rojas | Ingeniero en Sistemas & Prevención de Fraudes</title>
     <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <h1>Bienvenido</h1>
-        <p>Hola, soy José Juventino Leal Rojas. Aquí puedes descargar o visualizar mi CV.</p>
-        
-        <a href=" Juventino_Leal_Rojas_CV.pdf" download class="download-button">Descargar CV</a>
-        
-        <button id="quick-view-btn" class="quick-view-button">Vista rápida</button>
-        
-        <div id="quick-view" class="hidden">
-            <iframe src=" Juventino_Leal_Rojas_CV.pdf" width="100%" height="600px"></iframe>
-        </div>
-    </div>
 
-    <script>
-        // Script para mostrar el iframe al hacer clic en "Vista rápida"
-        document.getElementById("quick-view-btn").addEventListener("click", function() {
-            var quickViewDiv = document.getElementById("quick-view");
-            if (quickViewDiv.classList.contains("hidden")) {
-                quickViewDiv.classList.remove("hidden");
-            } else {
-                quickViewDiv.classList.add("hidden");
-            }
-        });
-    </script>
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">JL<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">Perfil</a></li>
+                    <li><a href="#experience">Experiencia</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                    <li><a href="#certifications">Certificaciones</a></li>
+                    <li><a href="#education">Educación</a></li>
+                </ul>
+            </nav>
+            <a href="Juventino_Leal_Rojas_CV.pdf" download class="btn btn-primary nav-btn">
+                <i class="fa-solid fa-file-arrow-down"></i> Descargar CV
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-profile-frame">
+                <!-- Visualización para foto en formato PDF -->
+                <object data="tino.pdf" type="application/pdf" class="profile-photo-pdf">
+                    <div class="photo-fallback">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                </object>
+            </div>
+            <div class="hero-text">
+                <span class="badge">Prevención de Fraudes & Fintech</span>
+                <h1>José Juventino Leal Rojas</h1>
+                <h2>Ingeniero en Sistemas Computacionales</h2>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> Monterrey, Nuevo León, México</p>
+                <p class="summary-text">
+                    Especializado en Prevención de Fraudes, Análisis de Riesgo y Cumplimiento Financiero (KYC/AML) en el sector Bancario y Fintech. Perfil híbrido con competencias técnicas en bases de datos (SQL Server) e integración de IA para la optimización de procesos y mitigación de riesgos.
+                </p>
+                
+                <div class="action-buttons">
+                    <a href="Juventino_Leal_Rojas_CV.pdf" download class="btn btn-primary">
+                        <i class="fa-solid fa-download"></i> Descargar CV
+                    </a>
+                    <a href="mailto:josejuventinolealrojas@gmail.com" class="btn btn-outline">
+                        <i class="fa-solid fa-envelope"></i> Contactar por Email
+                    </a>
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="btn btn-icon" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="tel:+528115020970" class="btn btn-icon" title="Teléfono">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resumen Profesional -->
+    <section id="about" class="section dark-bg">
+        <div class="container">
+            <h2 class="section-title">Perfil Profesional</h2>
+            <div class="about-card">
+                <p>
+                    Ingeniero en Sistemas Computacionales especializado en la <strong>Prevención de Fraudes, Análisis de Riesgo y Cumplimiento Financiero (KYC/AML)</strong> dentro del sector Bancario y Fintech. Perfil híbrido con competencias técnicas en bases de datos (SQL Server), lo que me permite no solo identificar patrones transaccionales anómalos, sino también proponer y optimizar reglas lógicas en motores de riesgo automatizados.
+                </p>
+                <p>
+                    Experiencia sólida en mitigación de fraudes en tiempo real, validación de identidad, onboarding digital y conocimiento amplio de productos y procesos bancarios regulados.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia Profesional -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experiencia Profesional</h2>
+            
+            <div class="timeline">
+                
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <div>
+                                <h3>Analista de Prevención de Fraudes</h3>
+                                <h4>Farmacias del Ahorro FINTECH (CuentaMonedero)</h4>
+                            </div>
+                            <span class="job-date"><i class="fa-regular fa-calendar-days"></i> Enero 2026 – Actualidad</span>
+                        </div>
+                        <ul class="job-details">
+                            <li><strong>Monitoreo transaccional en tiempo real:</strong> Supervisión diaria en tarjetas físicas/digitales (Wallet, Chip, Contactless), retiros, depósitos y SPEI.</li>
+                            <li><strong>Evaluación de comportamiento y riesgo:</strong> Desarrollo de perfiles de riesgo del usuario para identificar inconsistencias y mitigar vulnerabilidades.</li>
+                            <li><strong>Validación SPEI y Onboarding KYC:</strong> Verificación de transferencias interbancarias directamente en Banxico y pruebas de vida para perfiles de alto riesgo.</li>
+                            <li><strong>Optimización del motor de riesgo:</strong> Diseño y actualización de reglas automatizadas de prevención de fraude, reduciendo falsos positivos.</li>
+                            <li><strong>Gestión de incidencias:</strong> Bloqueos preventivos basados en listas negras (CLABEs, correos, geolocalizaciones) y atención vía Jira.</li>
+                            <li><strong>Análisis y Reportería con IA:</strong> Elaboración de reportes transaccionales e investigación con IA Generativa (ChatGPT, Gemini) mediante ingeniería de prompts para identificar nuevas tendencias de fraude global.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <div>
+                                <h3>Analista de Verificación de Crédito Automotriz</h3>
+                                <h4>Hey Banco</h4>
+                            </div>
+                            <span class="job-date"><i class="fa-regular fa-calendar-days"></i> Agosto 2024 – Enero 2026</span>
+                        </div>
+                        <ul class="job-details">
+                            <li><strong>Evaluación financiera:</strong> Análisis y dictaminación de la capacidad de pago y solvencia de Personas Físicas y PFAE para minimizar morosidad.</li>
+                            <li><strong>Validación y cumplimiento:</strong> Cotejo de información del cliente garantizando estricto apego a políticas de riesgo.</li>
+                            <li><strong>Entrevistas de identificación:</strong> Entrevistas telefónicas estructuradas para validar solvencia y estabilidad laboral.</li>
+                            <li><strong>Prevención de riesgo operativo:</strong> Identificación oportuna de documentación inconsistente, alteraciones o alertas de suplantación.</li>
+                            <li><strong>Optimización de criterios con IA:</strong> Uso de IA como soporte analítico para contrastar perfiles de riesgo y afinar redacción de reportes ejecutivos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <div>
+                                <h3>Analista de Prevención de Fraudes</h3>
+                                <h4>Citibanamex</h4>
+                            </div>
+                            <span class="job-date"><i class="fa-regular fa-calendar-days"></i> Octubre 2022 – Julio 2024</span>
+                        </div>
+                        <ul class="job-details">
+                            <li><strong>Mitigación de alertas:</strong> Identificación y resolución de alertas de seguridad generadas por operaciones inusuales en TDC, TDD y SPEI.</li>
+                            <li><strong>Análisis forense de cuentas:</strong> Evaluación de estados de cuenta para interpretar patrones de cargos no reconocidos.</li>
+                            <li><strong>Contención de riesgo:</strong> Contacto con clientes para evaluar tipologías de fraude y ejecutar bloqueos preventivos/correctivos.</li>
+                            <li><strong>Gestión de aclaraciones:</strong> Asesoría a usuarios sobre prevención de ciberataques como Vishing, Phishing y Pharming.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 4 & 5 Compact -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <div>
+                                <h3>Ejecutivo de Cobranza</h3>
+                                <h4>Consorcio Jurídico S.A. de C.V.</h4>
+                            </div>
+                            <span class="job-date">Ene 2021 – Sep 2022</span>
+                        </div>
+                        <p class="short-desc">Seguimiento y negociación proactiva para recuperación de cartera vencida en distintas etapas de mora.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades Técnicas y Competencias -->
+    <section id="skills" class="section dark-bg">
+        <div class="container">
+            <h2 class="section-title">Habilidades Técnicas y Conocimientos</h2>
+            <div class="skills-grid">
+                
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Bases de Datos & SQL</h3>
+                    <p>SQL Server, MySQL, PostgreSQL. Creación de Subqueries, Triggers, Views, Jobs, DDL, DML y DCL.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Sector Financiero & Risk</h3>
+                    <p>Procesos KYC / Onboarding, Pruebas de Vida, Protocolos Banxico (SPEI), Mitigación de Falsos Positivos, Normativa Financiera.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>IA Generativa & Prompts</h3>
+                    <p>Uso avanzado de ChatGPT y Gemini con Prompt Engineering aplicado a investigación de fraude y automatización de reportes.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Programación & Software</h3>
+                    <p>Python, HTML, CSS, JavaScript, Excel avanzado (Tablas Dinámicas, Reportes Transaccionales), Jira, Azure.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificaciones -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title">Certificaciones Oficiales</h2>
+            <div class="cert-grid">
+                
+                <div class="cert-card">
+                    <div class="cert-badge"><i class="fa-solid fa-certificate"></i></div>
+                    <h3>Prevención de Fraudes</h3>
+                    <p class="cert-issuer">Asociación de Bancos de México (ABM, A. C.)</p>
+                    <span class="cert-date">Expedición: Noviembre 2025</span>
+                    <small class="cert-id">ID Credencial: 4ABE39665D99C49C6A1E32677BC52F9C</small>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-badge"><i class="fa-solid fa-shield-virus"></i></div>
+                    <h3>PLD y FT General 7.2</h3>
+                    <p class="cert-issuer">Asociación de Bancos de México (ABM, A. C.)</p>
+                    <span class="cert-date">Expedición: Abril 2025</span>
+                    <small class="cert-id">ID Credencial: ADBE40E4E977F19CB00BA4404728DE06</small>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Educación -->
+    <section id="education" class="section dark-bg">
+        <div class="container">
+            <h2 class="section-title">Educación</h2>
+            <div class="education-grid">
+                
+                <div class="edu-card">
+                    <h3>Licenciatura en Ingeniería en Sistemas Computacionales</h3>
+                    <p class="edu-school">Instituto Tecnológico de Nuevo León</p>
+                    <p class="edu-spec"><i class="fa-solid fa-award"></i> Especialidad en Ciberseguridad - Internet de las cosas</p>
+                </div>
+
+                <div class="edu-card">
+                    <h3>Técnico en Programación</h3>
+                    <p class="edu-school">CBTis #99</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p><strong>José Juventino Leal Rojas</strong> — Disponible para oportunidades en Prevención de Fraudes, Riesgo y Cumplimiento.</p>
+            <div class="footer-links">
+                <a href="mailto:josejuventinolealrojas@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+                <a href="tel:+528115020970"><i class="fa-solid fa-phone"></i> +52 811 502 0970</a>
+                <a href="Juventino_Leal_Rojas_CV.pdf" download><i class="fa-solid fa-file-pdf"></i> Descargar CV</a>
+            </div>
+            <small>&copy; 2026 José Juventino Leal Rojas. Desarrollado para GitHub Pages.</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
