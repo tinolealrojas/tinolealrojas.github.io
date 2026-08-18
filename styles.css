@@ -119,11 +119,12 @@ body {
     justify-content: center;
 }
 
-.profile-photo-pdf {
+/* Reemplaza la antigua clase .profile-photo-pdf por esta en styles.css */
+.profile-photo {
     width: 100%;
     height: 100%;
-    border: none;
     object-fit: cover;
+    object-position: center;
 }
 
 .photo-fallback {
